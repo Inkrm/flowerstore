@@ -1,0 +1,79 @@
+/* Navbar.css */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: white;
+  z-index: 100;
+}
+
+.nav-content-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.nav-link-left,
+.nav-link-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.links {
+  position: relative;
+  text-decoration: none;
+  color: black;
+}
+
+/* Hover effect with duplicate text */
+.links .link-text:first-child {
+  transition: transform 0.3s;
+}
+
+.links .link-text:last-child {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  opacity: 0;
+  transition: all 0.3s;
+}
+
+.links:hover .link-text:first-child {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+
+.links:hover .link-text:last-child {
+  transform: translateY(-100%);
+  opacity: 1;
+}
+
+/* Mobile menu */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 300px;
+  height: 100vh;
+  background: white;
+  padding: 2rem;
+  z-index: 101;
+}
+
+.nav-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0,0,0,0.5);
+  z-index: 100;
+}
+
+@media (max-width: 768px) {
+  .nav-link-wrap {
+    display: none;
+  }
+}
