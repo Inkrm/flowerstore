@@ -1,0 +1,254 @@
+/* -------------------------------------------------------
+   FONT FAMILY — GILROY (all weights)
+-------------------------------------------------------- */
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('../assets/fonts/Gilroy Font Family/Gilroy-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('../assets/fonts/Gilroy Font Family/Gilroy-ExtraLight.ttf') format('opentype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('../assets/fonts/Gilroy Font Family/Gilroy-Light.ttf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('../assets/fonts/Gilroy Font Family/Gilroy-Regular.ttf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('../assets/fonts/Gilroy Font Family/Gilroy-Medium.ttf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('../assets/fonts/Gilroy Font Family/Gilroy-SemiBold.ttf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('../assets/fonts/Gilroy Font Family/Gilroy-Bold.ttf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('../assets/fonts/Gilroy Font Family/Gilroy-ExtraBold.ttf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('../assets/fonts/Gilroy Font Family/Gilroy-Black.ttf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Root font */
+html, body {
+  font-family: 'Gilroy', sans-serif;
+}
+
+/* -------------------------------------------------------
+   DESKTOP TYPOGRAPHY (≥ 1224px)
+-------------------------------------------------------- */
+
+@media only screen and (min-width: 1224px) {
+
+  h1 {
+    font-size: 67px;
+    line-height: 1.2;
+    font-weight: 600;
+  }
+
+  h2 {
+    font-size: 50px;
+    line-height: 1.2;
+    font-weight: 600;
+  }
+
+  h3 {
+    font-size: 38px;
+    line-height: 1.2;
+    font-weight: 500;
+  }
+
+  h4 {
+    font-size: 28px;
+    line-height: 1.2;
+    font-weight: 500;
+  }
+
+  h5 {
+    font-size: 21px;
+    line-height: 1.2;
+    font-weight: 500;
+  }
+
+  h6 {
+    font-size: 16px;
+    line-height: 1.2;
+    font-weight: 500;
+  }
+
+  .subtitle {
+    font-size: 18px;
+    line-height: 1.2;
+    font-weight: 500;
+  }
+
+  p, .body {
+    font-size: 16px;
+    line-height: 1.4;
+    font-weight: 400;
+  }
+
+  .button {
+    font-size: 16px;
+    line-height: 1.2;
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+
+  a, .link {
+    font-size: 16px;
+    line-height: 1.2;
+    font-weight: 500;
+  }
+
+  .overline {
+    font-size: 14px;
+    line-height: 1.2;
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+
+  .caption {
+    font-size: 14px;
+    line-height: 1.2;
+    font-weight: 400;
+  }
+
+  .caption-small {
+    font-size: 12px;
+    line-height: 1.2;
+    font-weight: 500;
+  }
+}
+
+/* -------------------------------------------------------
+   MOBILE TYPOGRAPHY (≤ 320px)
+-------------------------------------------------------- */
+
+@media only screen and (max-width: 320px) {
+
+  h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    font-weight: 500;
+  }
+
+  h2 {
+    font-size: 34px;
+    line-height: 1.2;
+    font-weight: 500;
+  }
+
+  h3 {
+    font-size: 26px;
+    line-height: 1.2;
+    font-weight: 400;
+  }
+
+  h4 {
+    font-size: 22px;
+    line-height: 1.2;
+    font-weight: 400;
+  }
+
+  h5 {
+    font-size: 18px;
+    line-height: 1.2;
+    font-weight: 500;
+  }
+
+  h6 {
+    font-size: 16px;
+    line-height: 1;
+    font-weight: 500;
+  }
+
+  .subtitle {
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 500;
+  }
+
+  p, .body {
+    font-size: 16px;
+    line-height: 1.4;
+    font-weight: 400;
+  }
+
+  .button {
+    font-size: 14px;
+    line-height: 1;
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+
+  a, .link {
+    font-size: 14px;
+    line-height: 1.2;
+    font-weight: 500;
+  }
+
+  .overline {
+    font-size: 12px;
+    line-height: 1.2;
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+
+  .caption {
+    font-size: 14px;
+    line-height: 1.2;
+    font-weight: 400;
+  }
+
+  .caption-small {
+    font-size: 12px;
+    line-height: 1.2;
+    font-weight: 500;
+  }
+}

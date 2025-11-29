@@ -1,79 +1,68 @@
-/* Navbar.css */
-.navbar {
-  position: fixed;
-  top: 0;
-  width: 100%;
-  background: white;
-  z-index: 100;
-}
+@import "tailwindcss";
 
-.nav-content-grid {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 1rem 2rem;
-}
-
-.nav-link-left,
-.nav-link-right {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-}
-
-.links {
-  position: relative;
-  text-decoration: none;
-  color: black;
-}
-
-/* Hover effect with duplicate text */
-.links .link-text:first-child {
-  transition: transform 0.3s;
-}
-
-.links .link-text:last-child {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  opacity: 0;
-  transition: all 0.3s;
-}
-
-.links:hover .link-text:first-child {
-  transform: translateY(-100%);
-  opacity: 0;
-}
-
-.links:hover .link-text:last-child {
-  transform: translateY(-100%);
-  opacity: 1;
-}
-
-/* Mobile menu */
-.mobile-menu {
-  position: fixed;
-  top: 0;
-  right: 0;
-  width: 300px;
-  height: 100vh;
-  background: white;
-  padding: 2rem;
-  z-index: 101;
-}
-
-.nav-overlay {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100vh;
-  background: rgba(0,0,0,0.5);
-  z-index: 100;
-}
-
-@media (max-width: 768px) {
-  .nav-link-wrap {
-    display: none;
+/* Desktops and laptops ----------- */
+@media only screen 
+and (min-width : 1224px) {
+  .navbar {
+    @apply w-full fixed top-0 left-0 z-50;
   }
+  
+  .navbar-container {
+    @apply flex justify-between items-center px-8 py-4 bg-white shadow-md;
+  }
+  
+  .left-side,
+  .right-side {
+    @apply flex gap-4;
+  }
+  
+  .nav-link {
+    @apply text-black mx-4;
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+    text-decoration: none;
+  	letter-spacing: .033vw;
+  }
+  
+  /* The sliding text effect */
+  .nav-link .link-text {
+    display: block;
+    transition: transform 0.3s ease;
+  }
+  
+  .nav-link .link-text:first-child {
+    transform: translateY(0);
+  }
+  
+  .nav-link .link-text:last-child {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+  }
+  
+  .nav-link:hover .link-text:first-child {
+    transform: translateY(-100%);
+    color: black;
+  }
+  
+  .nav-link:hover .link-text:last-child {
+    transform: translateY(-100%);
+    color: black;
+  }
+}
+
+/* iPads (portrait) ----------- */
+@media only screen 
+and (min-device-width : 768px) 
+and (max-device-width : 1024px) 
+and (orientation : portrait) {
+  /* Styles */
+}
+
+/* Smartphones (portrait) ----------- */
+@media only screen 
+and (max-width : 320px) {
+  /* Styles */
 }
